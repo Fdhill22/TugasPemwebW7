@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dillz Coffee</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Dillz Coffee</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#order">Order</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <h2>Welcome to Dillz Coffee</h2>
+        <p>Enjoy the warmth of your favorite coffee</p>
+        <a href="#menu" class="btn">View Menu</a>
+    </section>
+
+    <!-- MENU SECTION -->
+    <section id="menu" class="menu section hidden">
+        <h2>Our Coffee</h2>
+        <div class="menu-container">
+            <div class="menu-item">
+                <h3>Americano</h3>
+                <p>Strong & bold espresso with hot water</p>
+            </div>
+            <div class="menu-item">
+                <h3>Cappuccino</h3>
+                <p>Espresso with steamed milk & foam</p>
+            </div>
+            <div class="menu-item">
+                <h3>Latte</h3>
+                <p>Smooth blend of espresso & milk</p>
+            </div>
+            <div class="menu-item">
+                <h3>Mocha</h3>
+                <p>Chocolate flavored latte</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about section hidden">
+        <h2>About Us</h2>
+        <p>Dillz Coffee is a small café that serves high-quality beans with love and passion. 
+           Feel the warm and relaxing atmosphere while enjoying your favorite coffee.</p>
+    </section>
+
+    <!-- ORDER FORM -->
+    <section id="order" class="order section hidden">
+        <h2>Order Now</h2>
+        <form id="orderForm">
+            <input type="text" id="name" placeholder="Your Name" />
+            <input type="text" id="coffee" placeholder="Coffee Type (ex: Latte)" />
+            <button type="submit" class="btn">Submit Order</button>
+        </form>
+        <p id="message"></p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 Dillz Coffee. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
